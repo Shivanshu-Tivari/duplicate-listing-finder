@@ -236,6 +236,7 @@ The confidence score is a heuristic similarity measure, not a statistically cali
 duplicate-listing-finder/
 |
 |-- main.py
+|-- app.py
 |-- preprocessing.py
 |-- matcher.py
 |-- listings.csv
@@ -257,6 +258,7 @@ duplicate-listing-finder/
 | File | Responsibility |
 |---|---|
 | main.py | Runs the application and generates reports |
+| app.py | Lightweight Streamlit dashboard for interactive inspection and CSV export |
 | preprocessing.py | Cleans text and extracts product attributes |
 | matcher.py | Calculates similarity and groups duplicate products |
 | test_matcher.py | Tests matching logic and output correctness |
@@ -300,6 +302,20 @@ To keep renewed products separate from new products:
 ```bash
 python main.py --separate-renewed
 ```
+
+### 4. Run the local Streamlit demo
+
+```bash
+streamlit run app.py
+```
+
+If `streamlit` is not directly on `PATH`, use:
+
+```bash
+python -m streamlit run app.py
+```
+
+The dashboard supports both the included `listings.csv` dataset and custom CSV uploads, runs duplicate detection on demand, provides searchable tables for groups, listings, confidence scores, and review candidates, and allows downloading `groups.csv`, `group_details.csv`, `review_candidates.csv`, and `report.json`.
 
 ## Sample Execution Output
 
