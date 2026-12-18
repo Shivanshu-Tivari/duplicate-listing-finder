@@ -1,0 +1,18 @@
+{
+  "total_listings_processed": 500,
+  "total_distinct_products": 160,
+  "duplicate_groups_count": 126,
+  "singleton_groups_count": 34,
+  "listings_in_duplicate_groups": 466,
+  "redundant_listings": 340,
+  "average_confidence_matched_groups": 0.9845,
+  "confidence_counts_matched_groups": {
+    "High": 118,
+    "Medium": 8,
+    "Low": 0
+  },
+  "ambiguous_matches_count": 54,
+  "blocked_transitive_merges_count": 0,
+  "processing_time_seconds": 0.7355,
+  "confidence_note": "Confidence scores are heuristic explainable similarity scores in [0, 1], not statistically calibrated probabilities."
+}
